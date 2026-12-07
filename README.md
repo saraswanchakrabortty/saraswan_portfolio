@@ -21,6 +21,3 @@ yarn build
 yarn preview
 ```
 
-## Optional: Live Contact Form
-
-Copy `.env.example` to `.env` and set `VITE_CONTACT_ENDPOINT` to your backend or form provider URL (e.g., Formspree or Web3Forms). When unset, the form runs safely in preview mode.
